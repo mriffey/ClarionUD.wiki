@@ -1,0 +1,3 @@
+Welcome to the ClarionUD wiki!
+
+2017-12-29 "Global object fix" - means that in this version of UD, ClarionLive's version removed the global instance and replaced it with a per-procedure reference. Unfortunately, this means that any UD references in global locations (like the file manager event embeds) will no longer compile. I have commented out the code that populates the UD object in each proc and uncommented the global data instance of UD. 
